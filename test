@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Open Graph Meta Tags (WhatsApp, Facebook, Messenger Preview) -->
+  <meta property="og:title" content="Das ist der Titel">
+  <meta property="og:description" content="Hier steht meine kleine hübsche Beschreibung vom Link">
+  <meta property="og:image" content="https://app.alfima.com/images/cpXCH4ArhOhpWQjoEBFYnlR7tYUEhPX7ILkYemK-554/dpr:2/q:75/rs:fit:512:512/f:png/czM6Ly9hbGZpbWEt/cHJvZC9wcm9kdWN0/cy9pbWFnZXMvMDFr/a2U3bnZlN3Z4ZGt5/ZTJjM2ZhejU0Yjgu/cG5n.png">
+  <meta property="og:type" content="website">
+
+  <!-- Weiterleitung -->
+  <meta http‑equiv="refresh" content="0;url=https://alfima.com/lernweltensw">
+
+  <title>Weiterleitung…</title>
+</head>
+<body>
+  <p>Weiterleitung…</p>
+</body>
+</html>
